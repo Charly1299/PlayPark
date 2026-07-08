@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayPark</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <nav class="nav" aria-label="Navegacion principal">
+        <a class="brand" href="#inicio" aria-label="Urbana Obra Civil">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>
+            <strong>PlayPark</strong>
+            <small>Comercializadora y Desarrolladora</small>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#cotizar">Cotizar</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Construcción urbana y recreativa</p>
+          <h1>Parques, juegos infantiles, ciclovías y vías listas para usarse.</h1>
+          <p>
+            Ejecutamos obra civil para espacios públicos: instalación de juegos,
+            rehabilitación integral de parques, mejoramiento vial y construcción de
+            ciclovías con planeación, seguridad y acabados durables.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#cotizar">Solicitar estimación</a>
+            <a class="btn ghost" href="#proyectos">Ver obras</a>
+          </div>
+        </div>
+
+        <div class="site-visual reveal" aria-label="Ilustración interactiva de parque urbano">
+          <div class="skyline">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="park-scene">
+            <div class="road">
+              <span class="lane"></span>
+            </div>
+            <div class="cycle-lane">
+              <span class="bike-dot one"></span>
+              <span class="bike-dot two"></span>
+              <span class="bike-dot three"></span>
+            </div>
+            <div class="playground">
+              <span class="slide"></span>
+              <span class="swing"></span>
+              <span class="roof"></span>
+            </div>
+            <button class="scene-pin pin-play" type="button" data-pin="Juegos seguros con superficie amortiguante">i</button>
+            <button class="scene-pin pin-road" type="button" data-pin="Vias rehabilitadas con señalización">i</button>
+            <button class="scene-pin pin-bike" type="button" data-pin="Ciclovías conectadas, visibles y continuas">i</button>
+          </div>
+          <p class="pin-message" id="pinMessage">Toca los puntos para explorar soluciones.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="stats" aria-label="Indicadores de servicio">
+        <article>
+          <strong>12+</strong>
+          <span>especialidades de obra urbana</span>
+        </article>
+        <article>
+          <strong>360</strong>
+          <span>gestión de proyecto, suministro e instalación</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>enfoque en seguridad y uso público</span>
+        </article>
+      </section>
+
+      <section class="section" id="servicios">
+        <div class="section-head reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Soluciones para transformar espacios públicos.</h2>
+          <p>Filtra por tipo de obra para revisar alcances y entregables.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar servicios">
+          <button class="filter active" type="button" data-filter="todos">Todos</button>
+          <button class="filter" type="button" data-filter="parques">Parques</button>
+          <button class="filter" type="button" data-filter="vialidad">Vialidad</button>
+          <button class="filter" type="button" data-filter="movilidad">Movilidad</button>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal" data-category="parques">
+            <span class="service-icon">01</span>
+            <h3>Instalación de juegos infantiles</h3>
+            <p>Montaje de módulos, columpios, resbaladillas, trepadores, bancas y superficies de seguridad.</p>
+          </article>
+          <article class="service-card reveal" data-category="parques">
+            <span class="service-icon">02</span>
+            <h3>Rehabilitación de parques</h3>
+            <p>Restauración de areas verdes, andadores, alumbrado, mobiliario urbano y zonas recreativas.</p>
+          </article>
+          <article class="service-card reveal" data-category="vialidad">
+            <span class="service-icon">03</span>
+            <h3>Vías de transito</h3>
+            <p>Reparación de banquetas, guarniciones, bacheo, pavimentos, rampas y cruces peatonales.</p>
+          </article>
+          <article class="service-card reveal" data-category="movilidad">
+            <span class="service-icon">04</span>
+            <h3>Construcción de ciclovías</h3>
+            <p>Trazado, confinamiento, pintura, señalización horizontal y vertical para movilidad segura.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contrast" id="proyectos">
+        <div class="section-head reveal">
+          <p class="eyebrow">Obras</p>
+          <h2>Elige un escenario y mira sus prioridades.</h2>
+        </div>
+        <div class="project-layout">
+          <div class="project-list reveal" aria-label="Seleccion de proyectos">
+            <button class="project-item active" type="button" data-project="parque">
+              Parque familiar
+              <span>Juegos, sombra, luminarias y andadores.</span>
+            </button>
+            <button class="project-item" type="button" data-project="ciclovia">
+              Corredor ciclista
+              <span>Confinamiento, cruces y señalización.</span>
+            </button>
+            <button class="project-item" type="button" data-project="vialidad">
+              Rehabilitación vial
+              <span>Pavimento, banquetas y accesibilidad.</span>
+            </button>
+          </div>
+          <article class="project-detail reveal" id="projectDetail">
+            <div class="detail-art parque-art" aria-hidden="true"></div>
+            <div>
+              <p class="eyebrow">Parque familiar</p>
+              <h3>Un espacio seguro para convivencia diaria.</h3>
+              <p>
+                Priorizamos superficies amortiguantes, circulaciones claras, mobiliario resistente,
+                iluminación y juegos por rango de edad para reducir mantenimiento y elevar uso.
+              </p>
+              <ul>
+                <li>Diagnóstico del área existente</li>
+                <li>Suministro e instalación de equipamiento</li>
+                <li>Entrega con limpieza, nivelación y pruebas</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="proceso">
+        <div class="section-head reveal">
+          <p class="eyebrow">Método</p>
+          <h2>De visita técnica a entrega operativa.</h2>
+        </div>
+        <div class="timeline">
+          <article class="step reveal">
+            <span>1</span>
+            <h3>Levantamiento</h3>
+            <p>Medición, revisión de accesos, estado actual, riesgos y condiciones del terreno.</p>
+          </article>
+          <article class="step reveal">
+            <span>2</span>
+            <h3>Propuesta</h3>
+            <p>Alcances, materiales, calendario, presupuesto y alternativas por prioridad.</p>
+          </article>
+          <article class="step reveal">
+            <span>3</span>
+            <h3>Ejecución</h3>
+            <p>Cuadrillas, suministro, control de calidad, seguridad de obra y reportes de avance.</p>
+          </article>
+          <article class="step reveal">
+            <span>4</span>
+            <h3>Entrega</h3>
+            <p>Limpieza final, verificacion, correcciones y cierre con evidencia fotografica.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section quote-section" id="cotizar">
+        <div class="quote-card reveal">
+          <div>
+            <p class="eyebrow">Cotización inicial</p>
+            <h2>Calcula un rango preliminar.</h2>
+            <p>
+              Ajusta el tipo de obra, superficie y complejidad. El resultado sirve para
+              orientar una primera conversacion comercial.
+            </p>
+          </div>
+          <form class="quote-form" id="quoteForm">
+            <label>
+              Tipo de obra
+              <select id="workType">
+                <option value="1350">Parque o área recreativa</option>
+                <option value="980">Rehabilitación vial</option>
+                <option value="1120">Ciclovía</option>
+                <option value="1550">Juegos infantiles completos</option>
+              </select>
+            </label>
+            <label>
+              Superficie aproximada: <strong id="areaValue">250 m2</strong>
+              <input id="areaRange" type="range" min="50" max="2500" step="50" value="250" />
+            </label>
+            <fieldset>
+              <legend>Complejidad</legend>
+              <label><input type="radio" name="complexity" value="1" checked /> Basica</label>
+              <label><input type="radio" name="complexity" value="1.25" /> Media</label>
+              <label><input type="radio" name="complexity" value="1.55" /> Alta</label>
+            </fieldset>
+            <output class="quote-result" id="quoteResult">$337,500 MXN</output>
+            <a class="btn primary full" id="whatsappLink" href="mailto:complaypark@hotmail.com?subject=Cotizacion%20de%20obra">Enviar solicitud</a>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong> Dirección: <br> Escocia N°3 Col.Parque San Andres <br> Ciudad de México C.P 04040</strong>
+      </div>
+      <div>
+        <strong> Correo: <br> complaypark@hotmail.com</strong>
+      </div>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
